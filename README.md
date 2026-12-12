@@ -1,6 +1,6 @@
 # PyVendas — Vendas Insights
 
-Relatório automático de vendas por loja, feito em Python no minicurso.
+Relatório automático de vendas por loja, feito em Python como projeto pessoal para praticar e compor meu repositório no GitHub.
 
 O script lê o arquivo `Vendas.xlsx`, calcula o faturamento, a quantidade vendida e o ticket médio por loja, e envia o relatório por e-mail.
 
